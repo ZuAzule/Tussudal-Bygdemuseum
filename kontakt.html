@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt Oss</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<header>
+    <h1>Tussudal Bygdemuseum</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="om-museet.html">Om museet</a></li>
+            <li><a href="besok-oss.html">Besøk oss</a></li>
+            <li><a href="utstillinger.html">Utstillinger</a></li>
+            <li><a href="arrangementer.html">Arrangementer</a></li>
+            <li><a href="omvisninger.html">Omvisninger</a></li>
+            <li><a href="kontakt.html" class="active">Kontakt oss</a></li>
+        </ul>
+    </nav>
+</header>
+
+<img src="images/kontakt-oss-hero.webp" alt="Kontakt oss" class="hero">
+
+<main>
+    <h2>Kontakt oss</h2>
+
+    <p>Har du spørsmål om utstillinger, omvisninger eller besøk?
+        Ta gjerne kontakt - vi hjelper deg gjerne!</p>
+
+    <p>📧 E-post: <a href="mailto:post@tussudal.no">post@tussudal.no</a></p>
+    <p>📞 Telefon: <a href="tel:12345678">123 45 678</a></p>
+    <p>📍 Adresse: Tussudal, Trøndelag</p>
+
+    <p><strong>Åpningstider:</strong><br>
+    Man-Fre: 10:00-16:00<br>
+    Lør-Søn: 11:00-17:00</p>
+
+    <section class="contact-form">
+        <h2>Send oss en melding</h2>
+
+        <form>
+            <label for="name">Navn:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Melding:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send melding</button>
+        </form>
+
+        <p class="success-message" style="display:none;">
+            Takk for meldingen! Vi svarer deg så fort som mulig
+        </p>
+
+    </section>
+
+    <section class="map">
+        <h2>Finn oss</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1105.06911016432!2d10.388440397626935!3d63.42849994703226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sno!2sno!4v1775931602604!5m2!1sno!2sno"
+            width="100%"
+            height="200"
+            style="border:0; border-radius:10px;">
+        </iframe>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Tussudal Bygdemuseum</p>
+    <p>E-post: post@tussudal.no | Tlf: 123 45 678</p>
+</footer>
+
+<script>
+    document.querySelector("form").addEventListener("submit", function(e) {
+        e.preventDefault();
+        document.querySelector(".success-message").style.display = "block";
+    });
+</script>
+
+</body>
+</html>
